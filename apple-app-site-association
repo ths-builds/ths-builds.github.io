@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["RU25RFH9P5.com.thomasschraml.visionaid"],
+        "components": [
+          { "/": "/vision/link*", "comment": "Return from the Meta AI app after linking the glasses" }
+        ]
+      }
+    ]
+  }
+}
