@@ -6,6 +6,12 @@
         "components": [
           { "/": "/vision/link*", "comment": "Return from the Meta AI app after linking the glasses" }
         ]
+      },
+      {
+        "appIDs": ["RU25RFH9P5.com.thomasschraml.visionaid.wlan"],
+        "components": [
+          { "/": "/vision-wlan/link*", "comment": "Return from the Meta AI app, second app Vision WLAN" }
+        ]
       }
     ]
   }
