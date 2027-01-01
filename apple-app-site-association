@@ -12,6 +12,12 @@
         "components": [
           { "/": "/vision-wlan/link*", "comment": "Return from the Meta AI app, second app Vision WLAN" }
         ]
+      },
+      {
+        "appIDs": ["RU25RFH9P5.com.thomasschraml.visionaid.bt"],
+        "components": [
+          { "/": "/vision-bt/link*", "comment": "Return from the Meta AI app, third app Vision BT" }
+        ]
       }
     ]
   }
